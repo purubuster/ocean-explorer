@@ -1,0 +1,321 @@
+/* =====================================
+   OCEAN EXPLORER — UNDERWATER JOURNAL
+===================================== */
+
+:root {
+    --ocean: #071e2c;
+    --paper: #102c3a;
+    --white: #f1f6f5;
+    --muted: #b5c9ce;
+    --aqua: #72ded5;
+    --coral: #ffad91;
+    --gold: #e9d49a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at 80% 10%, #174052 0%, transparent 35%),
+        linear-gradient(140deg, #071e2c, #102f40 55%, #071e2c);
+    color: var(--white);
+    font-family: Georgia, "Times New Roman", serif;
+    overflow-x: hidden;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 22px 7%;
+    background: rgba(7, 30, 44, 0.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav h2 {
+    color: var(--aqua);
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--coral);
+}
+
+/* =====================================
+   NOTEBOOK PAGE LAYOUT
+===================================== */
+
+main {
+    max-width: 1450px;
+    margin: auto;
+    padding: 0 9%;
+    position: relative;
+}
+
+main::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 5%;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(114, 222, 213, 0.7) 10%,
+        rgba(114, 222, 213, 0.7) 90%,
+        transparent
+    );
+}
+
+/* =====================================
+   ALL SECTIONS
+===================================== */
+
+main section {
+    padding: 115px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    scroll-margin-top: 90px;
+}
+
+main section > h2 {
+    max-width: 850px;
+    margin-bottom: 35px;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--aqua);
+}
+
+main section > p {
+    max-width: 850px;
+    margin-bottom: 55px;
+}
+
+/* =====================================
+   HOME — OCEAN COVER
+===================================== */
+
+#home {
+    min-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 23, 35, 0.95),
+            rgba(4, 23, 35, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1546026423-cc4642628d2b")
+        center / cover no-repeat;
+    padding: 100px 7%;
+}
+
+#home h1 {
+    max-width: 950px;
+    font-size: clamp(3.2rem, 8vw, 7rem);
+    line-height: 1.08;
+    font-weight: 400;
+    color: #ffffff;
+    letter-spacing: -2px;
+}
+
+#home h2 {
+    margin-top: 25px;
+    max-width: 700px;
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    font-weight: 400;
+    color: var(--coral);
+}
+
+#home p {
+    max-width: 650px;
+    margin-top: 25px;
+}
+
+/* =====================================
+   TYPOGRAPHY
+===================================== */
+
+h3 {
+    margin-bottom: 18px;
+    color: var(--coral);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+p {
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 1.12rem;
+    font-weight: 400;
+    line-height: 2;
+    letter-spacing: 0.2px;
+}
+
+article {
+    max-width: 850px;
+    margin: 65px 0;
+    padding-left: 28px;
+    border-left: 2px solid rgba(114, 222, 213, 0.35);
+    transition: border-color 0.3s ease;
+}
+
+article:hover {
+    border-left-color: var(--coral);
+}
+
+/* =====================================
+   OCEAN ZONES
+===================================== */
+
+#zones article:nth-of-type(1) h3 {
+    color: #f3d58a;
+}
+
+#zones article:nth-of-type(2) h3 {
+    color: #8ed8e9;
+}
+
+#zones article:nth-of-type(3) h3 {
+    color: #9faaff;
+}
+
+#zones article:nth-of-type(4) h3 {
+    color: #c5a5ef;
+}
+
+#zones article:nth-of-type(5) h3 {
+    color: #ff9ebd;
+}
+
+/* =====================================
+   MARINE LIFE
+===================================== */
+
+#marine-life article {
+    margin-top: 70px;
+}
+
+#marine-life article:nth-of-type(even) {
+    margin-left: 35px;
+}
+
+/* =====================================
+   DEEP SEA
+===================================== */
+
+#deep-sea {
+    background: linear-gradient(
+        120deg,
+        rgba(27, 19, 57, 0.35),
+        transparent
+    );
+}
+
+/* =====================================
+   DISCOVERIES
+===================================== */
+
+#discoveries {
+    background: linear-gradient(
+        120deg,
+        rgba(14, 75, 83, 0.25),
+        transparent
+    );
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 45px 8%;
+    text-align: center;
+    background: #041722;
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+footer p {
+    font-size: 0.95rem;
+    color: #9eb8c0;
+}
+
+/* Scroll Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.typing-effect {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #20D6D2;
+    width: 0;
+    animation:
+        typing 3s steps(13, end) forwards,
+        blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 13ch;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}

@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ocean Explorer | Welcome to the Ocean World</title>
+
+    <meta name="description" content="Discover the mysterious world beneath the ocean. Explore marine life, ocean zones and underwater ecosystems.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+/* BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* WEBSITE BACKGROUND */
+body {
+    background: linear-gradient(
+        to bottom,
+        #001f3f,
+        #003b5c,
+        #006994
+    );
+
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+/* MAIN HEADING */
+h1 {
+    font-size: 50px;
+    color: #00e5ff;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #00e5ff;
+}
+
+/* OTHER HEADINGS */
+h2 {
+    color: #7df9ff;
+    margin: 25px;
+}
+
+/* PARAGRAPHS */
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e0f7fa;
+}
+
+/* IMAGES */
+img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 15px;
+    border: 2px solid #00e5ff;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+    transition: 0.4s;
+}
+
+/* IMAGE HOVER EFFECT */
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00e5ff;
+}
+
+/* LINKS */
+a {
+    color: #00e5ff;
+    text-decoration: none;
+    margin: 12px;
+}
+
+a:hover {
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    color: #b2ebf2;
+}
+
+body {
+    background: linear-gradient(
+        to bottom,
+        #001F3F,
+        #003B5C,
+        #006994
+    );
+    color: #FFFFFF;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #001F3F,
+        #003B5C,
+        #006994,
+        #00E5FF
+    );
+
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+/* Ocean Text Highlight Effect */
+.highlight {
+    color: #20D6D2;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(32, 214, 210, 0.25) 100%
+    );
+    padding: 3px 8px;
+    border-bottom: 2px solid #20D6D2;
+    border-radius: 4px;
+    transition: 0.4s ease;
+}
+
+.highlight:hover {
+    color: #EAFBFF;
+    background-color: rgba(32, 214, 210, 0.3);
+}
+
+ .highlight-two {
+    color: #EAFBFF;
+    background: linear-gradient(
+        transparent 55%,
+        rgba(32, 214, 210, 0.45) 55%
+    );
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+  /* Slow Ocean Water Shimmer */
+.highlight-two {
+    background: linear-gradient(
+        110deg,
+        #20D6D2 20%,
+        #EAFBFF 40%,
+        #42E6C4 60%,
+        #20D6D2 80%
+    );
+
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    animation: oceanShimmer 5s linear infinite;
+}
+
+@keyframes oceanShimmer {
+    to {
+        background-position: 200% center;
+    }
+}
+
+/* Scroll Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Scroll Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+    <h2>OCEAN EXPLORER</h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Ocean</a></li>
+        <li><a href="#zones">Ocean Zones</a></li>
+        <li><a href="#marine-life">Marine Life</a></li>
+        <li><a href="#deep-sea">Deep Sea</a></li>
+        <li><a href="#discoveries">Discoveries</a></li>
+    </ul>
+</nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home">
+
+        <h1>Welcome to Ocean Explorer</h1>      
+
+
+            <h2>Discover the Mysterious World Under the Deep Ocean</h2>
+
+            <p>
+                Dive into the extraordinary world beneath the waves.
+                Discover incredible marine creatures, explore mysterious
+                underwater environments and learn about the beauty of
+                our blue planet.
+            </p>
+
+        </section>
+<!-- ABOUT OCEAN SECTION -->
+
+<section id="about">
+
+    <h2>Discover the World's Oceans</h2>
+
+    <h3>What Are Oceans?</h3>
+
+    <p>
+        Oceans are vast bodies of salt water that cover
+        approximately 71% of Earth's surface. They are home
+        to millions of marine organisms and play an important
+        role in maintaining life on our planet.
+    </p>
+
+    <h3>Why Are Oceans Important?</h3>
+
+    <p>
+        Oceans regulate Earth's climate, absorb heat,
+        support marine ecosystems and contribute to
+        the global water cycle.
+    </p>
+
+    <h3>The Five Major Oceans</h3>
+
+    <ul>
+        <li>Pacific Ocean</li>
+        <li>Atlantic Ocean</li>
+        <li>Indian Ocean</li>
+        <li>Southern Ocean</li>
+        <li>Arctic Ocean</li>
+    </ul>
+
+    <h3>Explore the Unknown</h3>
+
+    <p>
+        From colourful coral reefs to the darkest parts
+        of the deep sea, oceans contain extraordinary
+        environments that scientists continue to explore.
+    </p>
+
+</section>
+<!-- OCEAN ZONES SECTION -->
+
+<section id="zones">
+
+    <h2>Explore the Five Ocean Zones</h2>
+
+    <p>
+        The ocean is divided into different depth zones.
+        Each zone has unique environmental conditions,
+        sunlight levels and marine creatures.
+    </p>
+
+    <article>
+
+        <h3>1. Sunlight Zone (Epipelagic)</h3>
+
+        <p>
+            The Sunlight Zone extends from the ocean surface
+            to approximately 200 metres deep. Sunlight reaches
+            this zone, allowing photosynthesis to occur.
+            Dolphins, sea turtles and many fish live here.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>2. Twilight Zone (Mesopelagic)</h3>
+
+        <p>
+            This zone extends from approximately 200 to
+            1,000 metres. Very little sunlight reaches here.
+            Many creatures have special adaptations for
+            living in low-light conditions.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>3. Midnight Zone (Bathypelagic)</h3>
+
+        <p>
+            The Midnight Zone extends from approximately
+            1,000 to 4,000 metres. It receives no sunlight
+            and is home to fascinating deep-sea creatures
+            such as anglerfish.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>4. Abyssal Zone (Abyssopelagic)</h3>
+
+        <p>
+            This zone extends from approximately 4,000
+            to 6,000 metres. It is extremely cold, dark
+            and experiences enormous water pressure.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>5. Hadal Zone (Hadalpelagic)</h3>
+
+        <p>
+            The Hadal Zone exists in the deepest ocean
+            trenches, generally below 6,000 metres.
+            Specially adapted organisms survive in
+            this extreme underwater environment.
+        </p>
+
+    </article>
+
+  </section>
+
+<br>
+  <!-- MARINE LIFE SECTION -->
+
+<section id="marine-life">
+
+    <h2 class="highlight">Marine Life</h2>
+
+    <p>
+        The ocean is home to millions of living organisms.
+        From tiny plankton to enormous whales, marine life
+        plays an important role in maintaining the balance
+        of underwater ecosystems.
+    </p>
+
+    <article>
+
+        <h3>1. Sharks – The Ocean Predators</h3>
+
+        <p>
+            Sharks are powerful marine animals found in oceans
+            around the world. They have existed for millions
+            of years and play an important role in maintaining
+            the balance of marine ecosystems.
+        </p>
+<img src="./ass/shark.jpg" alt="Shark swimming underwater with its dorsal fin visible">
+    </article>
+
+    <article>
+
+        <h3>2. Dolphins – The Intelligent Swimmers</h3>
+
+        <p>
+            Dolphins are intelligent marine mammals known for
+            their playful behaviour and communication skills.
+            They use sounds and echolocation to find food
+            and navigate underwater.
+        </p>
+<img src="./ass/doll.jpg" alt="Two dolphins swimming together in the deep blue ocean">
+    </article>
+
+    <article>
+
+        <h3>3. Whales – The Giants of the Ocean</h3>
+
+        <p>
+            Whales are among the largest animals on Earth.
+            Some whales travel thousands of kilometres
+            during migration. They breathe air through
+            blowholes and come to the ocean surface
+            regularly.
+        </p>
+<img src="./ass/whale.jpg" alt="Humpback whale swimming underwater with its long pectoral fin extended">
+    </article>
+
+    <article>
+
+        <h3>4. Sea Turtles – Ancient Ocean Travellers</h3>
+
+        <p>
+            Sea turtles are reptiles that spend most of
+            their lives in the ocean. They travel long
+            distances and help maintain healthy marine
+            ecosystems.
+        </p>
+<img src="./ass/seaguy.jpg" alt="Sea turtle swimming underwater in clear blue ocean water">
+    </article>
+
+    <article>
+
+        <h3>5. Jellyfish – Creatures of the Deep</h3>
+
+        <p>
+            Jellyfish are fascinating marine animals with
+            soft, transparent bodies. They move through
+            the water using gentle body movements and
+            ocean currents.
+        </p>
+
+        <img src="./ass/gulu.jpg" alt="Jellyfish in the deep ocean">
+
+    </article>
+
+    <article>
+
+        <h3>6. Coral Reefs – Underwater Cities</h3>
+
+        <p>
+            Coral reefs are colourful underwater ecosystems
+            built by tiny animals called coral polyps.
+            They provide shselter and food for many marine
+            species and are among the most diverse habitats
+            on Earth.
+        </p>
+        <img src="./ass/coral.jpg" alt="Beautiful underwater coral reef with tropical fish">
+
+    </article>
+
+  </section>
+    
+<!-- DEEP SEA SECTION -->
+
+<section id="deep-sea">
+
+    <h2 class="highlight-two">Deep Ocean</h2>
+
+     <h2 class="highlight-two">Deep Ocean</h2>
+
+    <p>
+        The deep sea is one of the most mysterious environments
+        on Earth. It lies far below the ocean surface, where
+        sunlight cannot reach. This hidden world contains
+        extraordinary creatures, unusual landscapes and
+        environments that scientists are still exploring.
+    </p>
+
+    <article>
+
+        <h3>1. What Is the Deep Sea?</h3>
+
+        <p>
+            The deep sea generally refers to the parts of the
+            ocean below approximately 200 metres. It is a
+            world of darkness, cold temperatures and enormous
+            water pressure.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>2. A World Without Sunlight</h3>
+
+        <p>
+            Sunlight becomes extremely weak as we travel deeper
+            into the ocean. Below a certain depth, natural
+            sunlight disappears completely. Many deep-sea
+            creatures have special adaptations to survive
+            in darkness.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>3. Amazing Deep-Sea Creatures</h3>
+
+        <p>
+            The deep sea is home to fascinating animals such
+            as anglerfish, giant squid, vampire squid and
+            gulper eels. Some creatures produce their own
+            light through a process called bioluminescence.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>4. Extreme Ocean Pressure</h3>
+
+        <p>
+            Water pressure increases as ocean depth increases.
+            Deep-sea animals have special body adaptations
+            that help them survive under this enormous
+            pressure.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>5. Hydrothermal Vents</h3>
+
+        <p>
+            Hydrothermal vents are openings on the ocean floor
+            that release hot, mineral-rich water. They support
+            unusual ecosystems where some organisms depend
+            on chemical energy rather than sunlight.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>6. The Deepest Ocean Trenches</h3>
+
+        <p>
+            Ocean trenches are long, narrow and extremely
+            deep areas of the ocean floor. The Mariana Trench
+            contains Challenger Deep, one of the deepest
+            known places in the world's oceans.
+        </p>
+
+    </article>
+
+</section>
+
+<!-- OCEAN DISCOVERIES SECTION -->
+
+<section id="discoveries">
+
+    <h2>Discover the Secrets of Ocean Exploration</h2>
+
+    <p>
+        The ocean is one of the least explored places on Earth.
+        Scientists use advanced technology, underwater vehicles
+        and research equipment to investigate its hidden
+        environments and discover new marine life.
+    </p>
+
+    <article>
+
+        <h3>1. Underwater Exploration</h3>
+
+        <p>
+            Underwater exploration allows scientists to study
+            marine ecosystems, ocean floors and underwater
+            environments. It helps us understand how oceans
+            work and how marine organisms survive.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>2. Submarines – Exploring Beneath the Waves</h3>
+
+        <p>
+            Submarines are special underwater vehicles designed
+            to travel beneath the ocean surface. They allow
+            researchers to explore deep underwater locations
+            that are difficult for humans to reach.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>3. ROVs – Robots of the Ocean</h3>
+
+        <p>
+            Remotely Operated Vehicles, also called ROVs,
+            are underwater robots controlled by people
+            from ships or other locations. They can carry
+            cameras and scientific instruments to explore
+            deep-sea environments.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>4. Ocean Research and Science</h3>
+
+        <p>
+            Ocean scientists study water temperature,
+            currents, marine animals and underwater
+            ecosystems. Their research helps us understand
+            climate change and protect ocean environments.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>5. Discovering New Marine Species</h3>
+
+        <p>
+            Scientists continue to discover marine organisms
+            that were previously unknown to science.
+            Exploring different ocean environments helps
+            researchers learn more about the incredible
+            diversity of life beneath the waves.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>6. The Future of Ocean Exploration</h3>
+
+        <p>
+            New technologies such as autonomous underwater
+            vehicles, advanced sensors and underwater robots
+            are making ocean exploration more advanced.
+            These technologies may help scientists discover
+            more about the mysteries of our oceans.
+        </p>
+
+    </article>
+
+</section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Ocean Explorer. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+    
+
+<img src="       " alt="Jellyfish">
+
+<img src="        " alt="Sea Turtle">
+
+<img src="         " alt="Dolphin">
+
+<img src="        " alt="Coral Reef">
+
+<img src="         " alt="Clownfish">
+
+<img src="         " alt="Underwater World">
+
+</body>
+</html>
